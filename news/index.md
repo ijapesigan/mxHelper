@@ -1,5 +1,14 @@
 # Changelog
 
+## mxHelper 0.0.5
+
+### Internal
+
+- The internal functions (`R/mxHelper-*-dot.R`) refer to their exported
+  counterparts as code, not as links (`` `MxHelperAtBounds()` ``).
+  Packages that copy these files no longer get roxygen warnings about
+  links that do not resolve. A test keeps such links out.
+
 ## mxHelper 0.0.4
 
 ### New features
