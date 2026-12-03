@@ -5,7 +5,7 @@
 #' `check_hess = FALSE`), and saves the fit to the same file,
 #' for simulations that keep each replication in its own file.
 #' Errors and warnings are recorded, not thrown.
-#' No input checks: see [MxHelperReadRunSave()].
+#' No input checks: see `MxHelperReadRunSave()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

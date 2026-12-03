@@ -1,6 +1,6 @@
 Package: mxHelper
 Title: Helper Functions for 'OpenMx'
-Version: 0.0.4
+Version: 0.0.5
 Authors@R: 
     person(given = "Ivan Jacob Agaloos",
            family = "Pesigan",
@@ -32,4 +32,4 @@ Suggests:
     rmarkdown,
     testthat
 VignetteBuilder: knitr
-Config/roxygen2/version: 8.1.1.9000
+Config/roxygen2/version: 8.1.2.9000

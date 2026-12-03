@@ -4,7 +4,7 @@
 #' When an eigenvalue is at most \eqn{10^{-6}}, the matrix is
 #' replaced by the nearest positive semidefinite matrix
 #' (`Matrix::nearPD()`).
-#' No input checks: see [MxHelperSigmaValues()].
+#' No input checks: see `MxHelperSigmaValues()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

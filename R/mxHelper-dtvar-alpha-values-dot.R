@@ -2,7 +2,7 @@
 #'
 #' Builds the starting values of the `p` by 1 intercept vector
 #' of a discrete-time vector autoregressive model.
-#' No input checks: see [MxHelperDTVARAlphaValues()].
+#' No input checks: see `MxHelperDTVARAlphaValues()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

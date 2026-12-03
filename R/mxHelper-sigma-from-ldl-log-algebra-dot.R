@@ -9,7 +9,7 @@
 #' (`mxRobustLog()`) plus \eqn{10^{-8}}.
 #' Unlike the softplus version, the diagonal is positive only
 #' when `column` is greater than 1.
-#' No input checks: see [MxHelperSigmaFromLDLLogAlgebra()].
+#' No input checks: see `MxHelperSigmaFromLDLLogAlgebra()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

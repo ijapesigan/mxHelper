@@ -4,7 +4,7 @@
 #' standard errors or the Hessian (`.MxHelperRunNoHessian()`), and saves
 #' the fit to the same file.
 #' Errors and warnings are recorded, not thrown.
-#' No input checks: see [MxHelperReadRunSaveNoHessian()].
+#' No input checks: see `MxHelperReadRunSaveNoHessian()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

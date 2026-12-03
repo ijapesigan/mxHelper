@@ -4,7 +4,7 @@
 #' parameters
 #' from `NULL`, a single value, a vector, or a matrix.
 #' Only the diagonal is kept.
-#' No input checks: see [MxHelperDiagFree()].
+#' No input checks: see `MxHelperDiagFree()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

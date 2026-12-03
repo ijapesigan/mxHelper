@@ -7,7 +7,7 @@
 #' Unlike `.MxHelperRelaxBoundsAtBounds()`, it ignores `allowed_bounds`
 #' and relaxes a lower bound of zero unchanged (zero stays
 #' zero).
-#' No input checks: see [MxHelperRelaxBounds()].
+#' No input checks: see `MxHelperRelaxBounds()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'
