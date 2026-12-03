@@ -6,7 +6,7 @@
 #' derivatives are removed from the compute plan.
 #' A model without a compute plan gets a minimal one
 #' (gradient descent, then the fit).
-#' No input checks: see [MxHelperStripHessian()].
+#' No input checks: see `MxHelperStripHessian()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

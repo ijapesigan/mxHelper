@@ -3,7 +3,7 @@
 #' Builds the starting values of a `p` by `p` symmetric matrix
 #' from `NULL`, a single value, a vector, or a matrix.
 #' The lower triangle is copied to the upper triangle.
-#' No input checks: see [MxHelperSymValues()].
+#' No input checks: see `MxHelperSymValues()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

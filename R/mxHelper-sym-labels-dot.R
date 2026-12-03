@@ -3,7 +3,7 @@
 #' Builds the parameter labels of a `p` by `p` symmetric matrix
 #' from the name of the matrix and the row and column indices.
 #' The lower triangle is copied to the upper triangle.
-#' No input checks: see [MxHelperSymLabels()].
+#' No input checks: see `MxHelperSymLabels()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

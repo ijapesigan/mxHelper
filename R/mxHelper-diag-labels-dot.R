@@ -3,7 +3,7 @@
 #' Builds the parameter labels of the diagonal of a `p` by `p` matrix
 #' from the name of the matrix and the row and column indices.
 #' Only the diagonal is kept.
-#' No input checks: see [MxHelperDiagLabels()].
+#' No input checks: see `MxHelperDiagLabels()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

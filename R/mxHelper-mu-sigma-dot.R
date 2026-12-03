@@ -8,7 +8,7 @@
 #' lower triangular and its diagonal bounded below by
 #' \eqn{10^{-6}}; its starting value is the Cholesky factor of the
 #' pairwise covariance matrix, made positive definite first.
-#' No input checks: see [MxHelperMuSigma()].
+#' No input checks: see `MxHelperMuSigma()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

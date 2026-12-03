@@ -3,7 +3,7 @@
 #' Builds the lower or the upper bounds of a `p` by `p` symmetric matrix
 #' from `NULL`, a single value, a vector, or a matrix.
 #' The lower triangle is copied to the upper triangle.
-#' No input checks: see [MxHelperSymBound()].
+#' No input checks: see `MxHelperSymBound()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

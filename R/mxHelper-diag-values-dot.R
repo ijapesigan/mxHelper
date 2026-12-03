@@ -3,7 +3,7 @@
 #' Builds the starting values of the diagonal of a `p` by `p` matrix
 #' from `NULL`, a single value, a vector, or a matrix.
 #' Only the diagonal is kept.
-#' No input checks: see [MxHelperDiagValues()].
+#' No input checks: see `MxHelperDiagValues()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

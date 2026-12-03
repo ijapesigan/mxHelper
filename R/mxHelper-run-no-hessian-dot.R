@@ -5,7 +5,7 @@
 #' (`OpenMx::mxTryHardWideSearch()`), then a local search
 #' (`OpenMx::mxTryHard()`) with normal jitter of scale 0.05,
 #' each with `tries_explore` extra tries.
-#' No input checks: see [MxHelperRunNoHessian()].
+#' No input checks: see `MxHelperRunNoHessian()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

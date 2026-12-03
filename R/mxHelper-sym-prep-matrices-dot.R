@@ -4,7 +4,7 @@
 #' symmetric matrix
 #' for `OpenMx::mxMatrix()`.
 #' Labels and bounds of fixed elements are set to `NA`.
-#' No input checks: see [MxHelperSymPrepMatrices()].
+#' No input checks: see `MxHelperSymPrepMatrices()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

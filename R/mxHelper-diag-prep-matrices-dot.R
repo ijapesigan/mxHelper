@@ -4,7 +4,7 @@
 #' `p` by `p` matrix
 #' for `OpenMx::mxMatrix()`.
 #' Labels and bounds of fixed elements are set to `NA`.
-#' No input checks: see [MxHelperDiagPrepMatrices()].
+#' No input checks: see `MxHelperDiagPrepMatrices()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

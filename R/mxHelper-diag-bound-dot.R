@@ -3,7 +3,7 @@
 #' Builds the lower or the upper bounds of the diagonal of a `p` by `p` matrix
 #' from `NULL`, a single value, a vector, or a matrix.
 #' Only the diagonal is kept.
-#' No input checks: see [MxHelperDiagBound()].
+#' No input checks: see `MxHelperDiagBound()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'

@@ -3,7 +3,7 @@
 #' Builds which elements of a `p` by `p` symmetric matrix are free parameters
 #' from `NULL`, a single value, a vector, or a matrix.
 #' The lower triangle is copied to the upper triangle.
-#' No input checks: see [MxHelperSymFree()].
+#' No input checks: see `MxHelperSymFree()`.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'
