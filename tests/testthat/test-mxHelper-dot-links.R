@@ -13,12 +13,12 @@ lapply(
       code = {
         files <- list.files(
           path = path,
-          pattern = "-dot\\.R$",
+          pattern = "-(dot|check)\\.R$",
           full.names = TRUE
         )
         testthat::skip_if(
           condition = length(x = files) == 0,
-          message = "no -dot.R sources (installed or coverage copy)"
+          message = "no -dot.R or -check.R sources (installed or coverage copy)"
         )
         hits <- unlist(
           x = lapply(
