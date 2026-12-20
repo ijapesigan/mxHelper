@@ -4,6 +4,8 @@
 #' codes 0, 1, 5, and 6, unless it is already a good fit
 #' ([MxHelperIsGoodFit()]) with a positive definite Hessian
 #' ([MxHelperHasPdHessian()]).
+#' A model changed after it was fitted (for example, new starting
+#' values or bounds) is always fitted again.
 #' On an error, the input model is returned.
 #' The arguments are checked first; the internal version,
 #' without checks, is the one other projects copy.
@@ -35,6 +37,9 @@
 #'   Largest condition number of the Hessian.
 #' @param silent Logical.
 #'   If `TRUE`, suppress the progress output of OpenMx.
+#' @param force Logical.
+#'   If `TRUE`, fit the model even when it is already good,
+#'   for example, when an estimate is at a bound.
 #' @param ... Further arguments to `OpenMx::mxTryHard()`.
 #'
 #' @return Returns an OpenMx model.
@@ -71,6 +76,7 @@ MxHelperRun <- function(model,
                         check_condition = FALSE,
                         cond_max = 1e12,
                         silent = FALSE,
+                        force = FALSE,
                         ...) {
   .CheckMxModel(
     x = model,
@@ -112,6 +118,10 @@ MxHelperRun <- function(model,
     x = silent,
     arg = "silent"
   )
+  .CheckFlag(
+    x = force,
+    arg = "force"
+  )
   .MxHelperRun(
     model = model,
     grad_tol = grad_tol,
@@ -123,6 +133,7 @@ MxHelperRun <- function(model,
     check_condition = check_condition,
     cond_max = cond_max,
     silent = silent,
+    force = force,
     ...
   )
 }

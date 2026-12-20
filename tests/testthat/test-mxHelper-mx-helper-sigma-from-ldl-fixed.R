@@ -82,6 +82,36 @@ lapply(
         )
       }
     )
+    testthat::test_that(
+      desc = paste(text, "keeps small variances exactly as given"),
+      code = {
+        sigma <- matrix(data = c(1e-9, 5e-10, 5e-10, 2e-9), nrow = 2)
+        ldl <- .MxHelperLDL(x = sigma)
+        out <- .MxHelperSigmaFromLDLFixed(
+          p = 2,
+          d_values = ldl$uc_d,
+          l_values = ldl$s_l,
+          row = c("y1", "y2"),
+          name = "s",
+          iden_name = NULL
+        )
+        model <- OpenMx::mxModel(
+          model = "m",
+          out,
+          OpenMx::mxMatrix(type = "Iden", nrow = 2, ncol = 2, name = "s_iden")
+        )
+        value <- OpenMx::mxEval(
+          expression = s,
+          model = model,
+          compute = TRUE
+        )
+        testthat::expect_equal(
+          object = unname(obj = value) / sigma,
+          expected = matrix(data = 1, nrow = 2, ncol = 2),
+          tolerance = 1e-6
+        )
+      }
+    )
   },
   text = "test-mxHelper-mx-helper-sigma-from-ldl-fixed"
 )

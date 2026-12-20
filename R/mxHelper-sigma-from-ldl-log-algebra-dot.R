@@ -1,4 +1,4 @@
-# nolint start: object_name_linter, object_length_linter.
+# nolint start: object_name_linter, object_length_linter. Reason: house style.
 #' OpenMx Algebra of a Covariance Matrix from LDL Parts (Log) (Internal)
 #'
 #' Builds the OpenMx algebra

@@ -1,6 +1,6 @@
 Package: mxHelper
 Title: Helper Functions for 'OpenMx'
-Version: 0.0.5
+Version: 0.0.6
 Authors@R: 
     person(given = "Ivan Jacob Agaloos",
            family = "Pesigan",
