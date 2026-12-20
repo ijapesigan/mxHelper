@@ -1,5 +1,31 @@
 # Changelog
 
+## mxHelper 0.0.6
+
+### Bug fixes
+
+- [`MxHelperIsGoodFit()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperIsGoodFit.md):
+  a gradient with a missing or infinite element no longer passes; the
+  element was ignored.
+- [`MxHelperRun()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperRun.md):
+  a model changed after its fit (new starting values or bounds) is
+  fitted again. It was returned without a fit when the old result was
+  good.
+- [`MxHelperSigmaFixed()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSigmaFixed.md)
+  and
+  [`MxHelperSigmaFromLDLFixed()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSigmaFromLDLFixed.md)
+  hold the covariance matrix exactly as given; 1e-8 was added to the
+  diagonal of D. The covariance matrix is now an `MxMatrix`, not an
+  algebra.
+- [`MxHelperSoftplus()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSoftplus.md)
+  no longer overflows for values near the largest number.
+
+### New features
+
+- [`MxHelperRun()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperRun.md)
+  gains `force` (default `FALSE`): fit the model even when it is already
+  good.
+
 ## mxHelper 0.0.5
 
 ### Internal

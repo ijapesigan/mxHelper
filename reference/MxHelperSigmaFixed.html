@@ -17,7 +17,7 @@ without checks, is the one other projects copy."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">mxHelper</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -94,9 +94,7 @@ If <code>NULL</code>, <code>&lt;name&gt;_iden</code>.</p></dd>
 Covariance when <code>values = NULL</code>: <code>"zero"</code> (1e-10 times
 the identity), <code>"identity"</code>, or <code>"diffused"</code> (1e10 times
 the identity).
-The algebra adds 1e-8 to each element of the diagonal of
-the LDL decomposition, so <code>"zero"</code> evaluates to
-(1e-10 + 1e-8) times the identity.</p></dd>
+The matrix holds these values exactly.</p></dd>
 
 </dl></div>
     <div class="section level2">
@@ -167,10 +165,21 @@ the LDL decomposition, so <code>"zero"</code> evaluates to
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> $sigma</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> mxAlgebra 'sigma' </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> $formula:  (sigma_l + sigma_iden) %*% vec2diag(((sigma_d + abs(sigma_d))/2 + mxRobustLog(1 + exp(-abs(sigma_d)))) + 1e-08) %*% t(sigma_l + sigma_iden) </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> $result: (not yet computed) &lt;0 x 0 matrix&gt;</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> dimnames: NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> FullMatrix 'sigma' </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> $labels: No labels assigned.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> $values</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      [,1] [,2]</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1,]    1    0</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [2,]    0    1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> $free: No free parameters.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> $lbound: No lower bounds assigned.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> $ubound: No upper bounds assigned.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> $sigma_vech</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> mxAlgebra 'sigma_vech' </span>

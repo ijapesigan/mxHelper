@@ -3,12 +3,16 @@
 codes 0, 1, 5, and 6, unless it is already a good fit
 (MxHelperIsGoodFit()) with a positive definite Hessian
 (MxHelperHasPdHessian()).
+A model changed after it was fitted (for example, new starting
+values or bounds) is always fitted again.
 On an error, the input model is returned.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy."><meta property="og:description" content="Fits the model with OpenMx::mxTryHard(), accepting status
 codes 0, 1, 5, and 6, unless it is already a good fit
 (MxHelperIsGoodFit()) with a positive definite Hessian
 (MxHelperHasPdHessian()).
+A model changed after it was fitted (for example, new starting
+values or bounds) is always fitted again.
 On an error, the input model is returned.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy."></head><body>
@@ -19,7 +23,7 @@ without checks, is the one other projects copy."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">mxHelper</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -52,6 +56,8 @@ without checks, is the one other projects copy."></head><body>
 codes 0, 1, 5, and 6, unless it is already a good fit
 (<code><a href="MxHelperIsGoodFit.html">MxHelperIsGoodFit()</a></code>) with a positive definite Hessian
 (<code><a href="MxHelperHasPdHessian.html">MxHelperHasPdHessian()</a></code>).
+A model changed after it was fitted (for example, new starting
+values or bounds) is always fitted again.
 On an error, the input model is returned.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy.</p>
@@ -70,6 +76,7 @@ without checks, is the one other projects copy.</p>
 <span>  check_condition <span class="op">=</span> <span class="cn">FALSE</span>,</span>
 <span>  cond_max <span class="op">=</span> <span class="fl">1e+12</span>,</span>
 <span>  silent <span class="op">=</span> <span class="cn">FALSE</span>,</span>
+<span>  force <span class="op">=</span> <span class="cn">FALSE</span>,</span>
 <span>  <span class="va">...</span></span>
 <span><span class="op">)</span></span></code></pre></div>
     </div>
@@ -131,6 +138,12 @@ Largest condition number of the Hessian.</p></dd>
 <dt id="arg-silent">silent<a class="anchor" aria-label="anchor" href="#arg-silent"></a></dt>
 <dd><p>Logical.
 If <code>TRUE</code>, suppress the progress output of OpenMx.</p></dd>
+
+
+<dt id="arg-force">force<a class="anchor" aria-label="anchor" href="#arg-force"></a></dt>
+<dd><p>Logical.
+If <code>TRUE</code>, fit the model even when it is already good,
+for example, when an estimate is at a bound.</p></dd>
 
 
 <dt id="arg--">...<a class="anchor" aria-label="anchor" href="#arg--"></a></dt>

@@ -114,10 +114,21 @@ MxHelperSigmaFromLDLFixed(
 #> 
 #> 
 #> $sigma
-#> mxAlgebra 'sigma' 
-#> $formula:  (sigma_l + sigma_iden) %*% vec2diag(((sigma_d + abs(sigma_d))/2 + mxRobustLog(1 + exp(-abs(sigma_d)))) + 1e-08) %*% t(sigma_l + sigma_iden) 
-#> $result: (not yet computed) <0 x 0 matrix>
-#> dimnames: NULL
+#> FullMatrix 'sigma' 
+#> 
+#> $labels: No labels assigned.
+#> 
+#> $values
+#>     y1  y2
+#> y1 2.0 0.5
+#> y2 0.5 1.0
+#> 
+#> $free: No free parameters.
+#> 
+#> $lbound: No lower bounds assigned.
+#> 
+#> $ubound: No upper bounds assigned.
+#> 
 #> 
 #> $sigma_vech
 #> mxAlgebra 'sigma_vech' 

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">mxHelper</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -34,6 +34,25 @@
       <small>Source: <a href="https://github.com/ijapesigan/mxHelper/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.0.6" id="mxhelper-006">mxHelper 0.0.6<a class="anchor" aria-label="anchor" href="#mxhelper-006"></a></h2>
+<div class="section level3">
+<h3 id="bug-fixes-0-0-6">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-0-0-6"></a></h3>
+<ul><li>
+<code><a href="../reference/MxHelperIsGoodFit.html">MxHelperIsGoodFit()</a></code>: a gradient with a missing or infinite element no longer passes; the element was ignored.</li>
+<li>
+<code><a href="../reference/MxHelperRun.html">MxHelperRun()</a></code>: a model changed after its fit (new starting values or bounds) is fitted again. It was returned without a fit when the old result was good.</li>
+<li>
+<code><a href="../reference/MxHelperSigmaFixed.html">MxHelperSigmaFixed()</a></code> and <code><a href="../reference/MxHelperSigmaFromLDLFixed.html">MxHelperSigmaFromLDLFixed()</a></code> hold the covariance matrix exactly as given; 1e-8 was added to the diagonal of D. The covariance matrix is now an <code>MxMatrix</code>, not an algebra.</li>
+<li>
+<code><a href="../reference/MxHelperSoftplus.html">MxHelperSoftplus()</a></code> no longer overflows for values near the largest number.</li>
+</ul></div>
+<div class="section level3">
+<h3 id="new-features-0-0-6">New features<a class="anchor" aria-label="anchor" href="#new-features-0-0-6"></a></h3>
+<ul><li>
+<code><a href="../reference/MxHelperRun.html">MxHelperRun()</a></code> gains <code>force</code> (default <code>FALSE</code>): fit the model even when it is already good.</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.0.5" id="mxhelper-005">mxHelper 0.0.5<a class="anchor" aria-label="anchor" href="#mxhelper-005"></a></h2>
 <div class="section level3">

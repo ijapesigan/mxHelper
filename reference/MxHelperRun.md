@@ -6,9 +6,10 @@ accepting status codes 0, 1, 5, and 6, unless it is already a good fit
 ([`MxHelperIsGoodFit()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperIsGoodFit.md))
 with a positive definite Hessian
 ([`MxHelperHasPdHessian()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperHasPdHessian.md)).
-On an error, the input model is returned. The arguments are checked
-first; the internal version, without checks, is the one other projects
-copy.
+A model changed after it was fitted (for example, new starting values or
+bounds) is always fitted again. On an error, the input model is
+returned. The arguments are checked first; the internal version, without
+checks, is the one other projects copy.
 
 ## Usage
 
@@ -24,6 +25,7 @@ MxHelperRun(
   check_condition = FALSE,
   cond_max = 1e+12,
   silent = FALSE,
+  force = FALSE,
   ...
 )
 ```
@@ -75,6 +77,11 @@ MxHelperRun(
 - silent:
 
   Logical. If `TRUE`, suppress the progress output of OpenMx.
+
+- force:
+
+  Logical. If `TRUE`, fit the model even when it is already good, for
+  example, when an estimate is at a bound.
 
 - ...:
 

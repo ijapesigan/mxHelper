@@ -7,7 +7,8 @@ Newton decrement g' H^{-1} g is below nd_tol
 (g the gradient, H the Hessian of the fit, positive definite):
 half of it is what a Newton step would still gain in the fit value,
 so the test does not depend on the scale of the parameters.
-Missing output counts as a bad fit.
+Missing output counts as a bad fit, and so does a gradient with
+an element that is missing or not finite.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy."><meta property="og:description" content="Tests whether a fitted model has a status code in ok_codes,
 a finite fit value (with require_finite_fit = TRUE), and a
@@ -17,7 +18,8 @@ Newton decrement g' H^{-1} g is below nd_tol
 (g the gradient, H the Hessian of the fit, positive definite):
 half of it is what a Newton step would still gain in the fit value,
 so the test does not depend on the scale of the parameters.
-Missing output counts as a bad fit.
+Missing output counts as a bad fit, and so does a gradient with
+an element that is missing or not finite.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy."></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -27,7 +29,7 @@ without checks, is the one other projects copy."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">mxHelper</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -64,7 +66,8 @@ Newton decrement <code>g' H^{-1} g</code> is below <code>nd_tol</code>
 (<code>g</code> the gradient, <code>H</code> the Hessian of the fit, positive definite):
 half of it is what a Newton step would still gain in the fit value,
 so the test does not depend on the scale of the parameters.
-Missing output counts as a bad fit.
+Missing output counts as a bad fit, and so does a gradient with
+an element that is missing or not finite.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy.</p>
     </div>

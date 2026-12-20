@@ -1,10 +1,10 @@
 # Softplus
 
 Computes the softplus \\(\log \left( 1 + \exp \left( x \right)
-\right)\\) elementwise, in a form that does not overflow: \\(\left( x +
-\left\| x \right\| \right) / 2 + \log \left( 1 + \exp \left( - \left\| x
-\right\| \right) \right)\\). The arguments are checked first; the
-internal version, without checks, is the one other projects copy.
+\right)\\) elementwise, in a form that does not overflow: \\(\max \left(
+x, 0 \right) + \log \left( 1 + \exp \left( - \left\| x \right\| \right)
+\right)\\). The arguments are checked first; the internal version,
+without checks, is the one other projects copy.
 
 ## Usage
 
