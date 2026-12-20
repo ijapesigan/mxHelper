@@ -3,7 +3,7 @@
 #' Computes the softplus
 #' \eqn{\log \left( 1 + \exp \left( x \right) \right)}
 #' elementwise, in a form that does not overflow:
-#' \eqn{\left( x + \left| x \right| \right) / 2 +
+#' \eqn{\max \left( x, 0 \right) +
 #' \log \left( 1 + \exp \left( - \left| x \right| \right)
 #' \right)}.
 #' The arguments are checked first; the internal version,

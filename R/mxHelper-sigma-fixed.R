@@ -24,9 +24,7 @@
 #'   Covariance when `values = NULL`: `"zero"` (1e-10 times
 #'   the identity), `"identity"`, or `"diffused"` (1e10 times
 #'   the identity).
-#'   The algebra adds 1e-8 to each element of the diagonal of
-#'   the LDL decomposition, so `"zero"` evaluates to
-#'   (1e-10 + 1e-8) times the identity.
+#'   The matrix holds these values exactly.
 #'
 #' @return Returns a named list of OpenMx matrices and algebras.
 #'

@@ -15,6 +15,7 @@ MxHelperRun(
   check_condition = FALSE,
   cond_max = 1e+12,
   silent = FALSE,
+  force = FALSE,
   ...
 )
 }
@@ -54,6 +55,10 @@ Largest condition number of the Hessian.}
 \item{silent}{Logical.
 If \code{TRUE}, suppress the progress output of OpenMx.}
 
+\item{force}{Logical.
+If \code{TRUE}, fit the model even when it is already good,
+for example, when an estimate is at a bound.}
+
 \item{...}{Further arguments to \code{OpenMx::mxTryHard()}.}
 }
 \value{
@@ -66,6 +71,8 @@ Fits the model with \code{OpenMx::mxTryHard()}, accepting status
 codes 0, 1, 5, and 6, unless it is already a good fit
 (\code{\link[=MxHelperIsGoodFit]{MxHelperIsGoodFit()}}) with a positive definite Hessian
 (\code{\link[=MxHelperHasPdHessian]{MxHelperHasPdHessian()}}).
+A model changed after it was fitted (for example, new starting
+values or bounds) is always fitted again.
 On an error, the input model is returned.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy.

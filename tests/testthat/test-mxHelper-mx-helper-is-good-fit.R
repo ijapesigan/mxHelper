@@ -136,6 +136,18 @@ lapply(
         )
       }
     )
+    testthat::test_that(
+      desc = paste(text, "rejects a gradient with a missing element"),
+      code = {
+        for (value in c(NA_real_, NaN, Inf)) {
+          fit <- .TestFit()
+          fit@output$gradient[2] <- value
+          testthat::expect_false(
+            object = .MxHelperIsGoodFit(x = fit)
+          )
+        }
+      }
+    )
   },
   text = "test-mxHelper-mx-helper-is-good-fit"
 )

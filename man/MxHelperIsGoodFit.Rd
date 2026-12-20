@@ -44,7 +44,8 @@ Newton decrement \verb{g' H^\{-1\} g} is below \code{nd_tol}
 (\code{g} the gradient, \code{H} the Hessian of the fit, positive definite):
 half of it is what a Newton step would still gain in the fit value,
 so the test does not depend on the scale of the parameters.
-Missing output counts as a bad fit.
+Missing output counts as a bad fit, and so does a gradient with
+an element that is missing or not finite.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy.
 }

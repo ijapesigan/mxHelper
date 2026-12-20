@@ -3,7 +3,8 @@ lapply(
   X = 1,
   FUN = function(i,
                  text) {
-    path <- testthat::test_path("..", "..", "R")
+    # not test_path(): it stops when the LaTeX documents run the tests
+    path <- file.path("..", "..", "R")
     testthat::skip_if_not(
       condition = dir.exists(paths = path),
       message = "package sources not found"

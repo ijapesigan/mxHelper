@@ -27,9 +27,7 @@ If \code{NULL}, \verb{<name>_iden}.}
 Covariance when \code{values = NULL}: \code{"zero"} (1e-10 times
 the identity), \code{"identity"}, or \code{"diffused"} (1e10 times
 the identity).
-The algebra adds 1e-8 to each element of the diagonal of
-the LDL decomposition, so \code{"zero"} evaluates to
-(1e-10 + 1e-8) times the identity.}
+The matrix holds these values exactly.}
 }
 \value{
 Returns a named list of OpenMx matrices and algebras.

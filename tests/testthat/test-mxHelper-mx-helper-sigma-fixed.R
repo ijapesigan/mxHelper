@@ -122,11 +122,10 @@ lapply(
       desc = paste(text, "the zero and diffused types scale the identity"),
       code = {
         for (type in c("zero", "diffused")) {
-          # the algebra adds 1e-8 to the diagonal of D
           scalar <- switch(
             EXPR = type,
-            zero = 1e-10 + 1e-8,
-            diffused = 1e10 + 1e-8
+            zero = 1e-10,
+            diffused = 1e10
           )
           model <- OpenMx::mxRun(
             model = OpenMx::mxModel(
@@ -157,6 +156,35 @@ lapply(
             tolerance = 1e-6
           )
         }
+      }
+    )
+    testthat::test_that(
+      desc = paste(text, "keeps small variances exactly as given"),
+      code = {
+        sigma <- matrix(data = c(1e-9, 5e-10, 5e-10, 2e-9), nrow = 2)
+        out <- .MxHelperSigmaFixed(
+          p = 2,
+          values = sigma,
+          row = c("y1", "y2"),
+          name = "s",
+          iden_name = NULL,
+          type = NULL
+        )
+        model <- OpenMx::mxModel(
+          model = "m",
+          out,
+          OpenMx::mxMatrix(type = "Iden", nrow = 2, ncol = 2, name = "s_iden")
+        )
+        value <- OpenMx::mxEval(
+          expression = s,
+          model = model,
+          compute = TRUE
+        )
+        testthat::expect_equal(
+          object = unname(obj = value) / sigma,
+          expected = matrix(data = 1, nrow = 2, ncol = 2),
+          tolerance = 1e-6
+        )
       }
     )
   },
