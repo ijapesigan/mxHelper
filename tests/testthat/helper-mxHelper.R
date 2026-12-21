@@ -122,3 +122,21 @@
     suppressWarnings = TRUE
   )
 }
+
+# The good fit with other values, not fitted again: its output is that of
+# .TestFit().
+.TestChanged <- function() {
+  fit <- .TestFit()
+  par <- OpenMx::omxGetParameters(model = fit)
+  OpenMx::omxSetParameters(
+    model = fit,
+    labels = names(x = par),
+    values = par + 0.3
+  )
+}
+
+# A model that fails in every run: its covariance matrix does not exist.
+.TestBroken <- function(model) {
+  model$expectation$covariance <- "missing"
+  model
+}

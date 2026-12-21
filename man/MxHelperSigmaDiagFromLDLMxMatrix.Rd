@@ -51,7 +51,9 @@ Column name of the column vector.}
 
 \item{d_equal}{Logical.
 If \code{TRUE}, the free diagonal elements share one label
-(\verb{<column_name>_eq}), so they are equal.}
+(\verb{<column_name>_eq}), so they are equal.
+Its bounds are the intersection of their bounds (an error when it
+is empty), and its starting value is that of the first of them.}
 }
 \value{
 Returns a named list of OpenMx matrices and algebras.
@@ -92,7 +94,8 @@ Other Covariance Matrix Functions:
 \code{\link[=MxHelperSigmaFromLDLLogAlgebra]{MxHelperSigmaFromLDLLogAlgebra()}},
 \code{\link[=MxHelperSigmaFromLDLMxMatrix]{MxHelperSigmaFromLDLMxMatrix()}},
 \code{\link[=MxHelperSigmaFromLDLSoftplusAlgebra]{MxHelperSigmaFromLDLSoftplusAlgebra()}},
-\code{\link[=MxHelperSoftplus]{MxHelperSoftplus()}}
+\code{\link[=MxHelperSoftplus]{MxHelperSoftplus()}},
+\code{\link[=MxHelperVarBound]{MxHelperVarBound()}}
 }
 \author{
 Ivan Jacob Agaloos Pesigan

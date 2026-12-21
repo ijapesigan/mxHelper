@@ -50,6 +50,42 @@ lapply(
         )
       }
     )
+    testthat::test_that(
+      desc = paste(text, "fits a model changed after its fit again"),
+      code = {
+        fit <- .MxHelperEnsureGoodHessian(
+          model = .TestChanged(),
+          tries_explore = 2,
+          tries_local = 2,
+          max_attempts = 2
+        )
+        testthat::expect_equal(
+          object = OpenMx::omxGetParameters(model = fit),
+          expected = OpenMx::omxGetParameters(model = .TestFit()),
+          tolerance = 1e-3
+        )
+      }
+    )
+    testthat::test_that(
+      desc = paste(text, "returns a model that needs rescue if all runs fail"),
+      code = {
+        for (model in list(.TestModel(), .TestChanged())) {
+          utils::capture.output(
+            fit <- suppressWarnings(
+              expr = .MxHelperEnsureGoodHessian(
+                model = .TestBroken(model = model),
+                tries_explore = 1,
+                tries_local = 1,
+                max_attempts = 2
+              )
+            ),
+            type = "message"
+          )
+          testthat::expect_s4_class(object = fit, class = "MxModel")
+          testthat::expect_true(object = .MxHelperNeedsRescue(model = fit))
+        }
+      }
+    )
   },
   text = "test-mxHelper-mx-helper-ensure-good-hessian"
 )

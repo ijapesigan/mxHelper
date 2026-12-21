@@ -62,9 +62,7 @@ for example, when an estimate is at a bound.}
 \item{...}{Further arguments to \code{OpenMx::mxTryHard()}.}
 }
 \value{
-Returns an OpenMx model.
-The internal version returns \code{NULL} when \code{model} is not an
-OpenMx model.
+Returns the fitted OpenMx model, or \code{NULL} when the run failed.
 }
 \description{
 Fits the model with \code{OpenMx::mxTryHard()}, accepting status
@@ -73,7 +71,8 @@ codes 0, 1, 5, and 6, unless it is already a good fit
 (\code{\link[=MxHelperHasPdHessian]{MxHelperHasPdHessian()}}).
 A model changed after it was fitted (for example, new starting
 values or bounds) is always fitted again.
-On an error, the input model is returned.
+When the run fails, \code{NULL} is returned with a warning, never the input
+model: its output would not be about its values.
 The arguments are checked first; the internal version,
 without checks, is the one other projects copy.
 }

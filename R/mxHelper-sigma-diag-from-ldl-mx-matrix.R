@@ -37,6 +37,8 @@
 #' @param d_equal Logical.
 #'   If `TRUE`, the free diagonal elements share one label
 #'   (`<column_name>_eq`), so they are equal.
+#'   Its bounds are the intersection of their bounds (an error when it
+#'   is empty), and its starting value is that of the first of them.
 #'
 #' @return Returns a named list of OpenMx matrices and algebras.
 #'
