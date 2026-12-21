@@ -72,7 +72,9 @@ MxHelperSigmaDiagFromLDLMxMatrix(
 - d_equal:
 
   Logical. If `TRUE`, the free diagonal elements share one label
-  (`<column_name>_eq`), so they are equal.
+  (`<column_name>_eq`), so they are equal. Its bounds are the
+  intersection of their bounds (an error when it is empty), and its
+  starting value is that of the first of them.
 
 ## Value
 
@@ -90,7 +92,8 @@ Other Covariance Matrix Functions:
 [`MxHelperSigmaFromLDLLogAlgebra()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSigmaFromLDLLogAlgebra.md),
 [`MxHelperSigmaFromLDLMxMatrix()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSigmaFromLDLMxMatrix.md),
 [`MxHelperSigmaFromLDLSoftplusAlgebra()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSigmaFromLDLSoftplusAlgebra.md),
-[`MxHelperSoftplus()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSoftplus.md)
+[`MxHelperSoftplus()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSoftplus.md),
+[`MxHelperVarBound()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperVarBound.md)
 
 ## Author
 

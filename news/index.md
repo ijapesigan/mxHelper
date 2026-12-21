@@ -1,5 +1,36 @@
 # Changelog
 
+## mxHelper 0.0.7
+
+### Changes to returned values
+
+- [`MxHelperRun()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperRun.md)
+  returns `NULL`, with a warning, when the run fails. It returned the
+  input model, whose old output could pass as a converged fit, or a
+  `"try-error"` object.
+
+### New features
+
+- [`MxHelperVarBound()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperVarBound.md)
+  translates bounds of variances into bounds of the softplus parameters.
+  The bounds hold exactly for the variances; a bound at or below 1e-8,
+  the smallest value of a free variance, is an error.
+
+### Bug fixes
+
+- [`MxHelperSigmaDiagFromLDLMxMatrix()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSigmaDiagFromLDLMxMatrix.md)
+  and
+  [`MxHelperSigmaFromLDLMxMatrix()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSigmaFromLDLMxMatrix.md)
+  with `d_equal = TRUE`: the bounds of the shared parameter are the
+  intersection of the bounds of the free elements, and an empty
+  intersection is an error. The bounds of the first element were used
+  for all. The starting value is that of the first free element, within
+  the bounds.
+- [`MxHelperEnsureGoodHessian()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperEnsureGoodHessian.md):
+  a model changed after its fit is fitted again, and a model whose runs
+  all fail is returned as a model without output, not as a `"try-error"`
+  object.
+
 ## mxHelper 0.0.6
 
 ### Bug fixes

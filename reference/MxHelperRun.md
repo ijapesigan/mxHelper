@@ -7,8 +7,9 @@ accepting status codes 0, 1, 5, and 6, unless it is already a good fit
 with a positive definite Hessian
 ([`MxHelperHasPdHessian()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperHasPdHessian.md)).
 A model changed after it was fitted (for example, new starting values or
-bounds) is always fitted again. On an error, the input model is
-returned. The arguments are checked first; the internal version, without
+bounds) is always fitted again. When the run fails, `NULL` is returned
+with a warning, never the input model: its output would not be about its
+values. The arguments are checked first; the internal version, without
 checks, is the one other projects copy.
 
 ## Usage
@@ -90,8 +91,7 @@ MxHelperRun(
 
 ## Value
 
-Returns an OpenMx model. The internal version returns `NULL` when
-`model` is not an OpenMx model.
+Returns the fitted OpenMx model, or `NULL` when the run failed.
 
 ## See also
 

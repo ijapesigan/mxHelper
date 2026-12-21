@@ -21,7 +21,7 @@ without checks, is the one other projects copy."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">mxHelper</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.6</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.7</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -132,7 +132,9 @@ Column name of the column vector.</p></dd>
 <dt id="arg-d-equal">d_equal<a class="anchor" aria-label="anchor" href="#arg-d-equal"></a></dt>
 <dd><p>Logical.
 If <code>TRUE</code>, the free diagonal elements share one label
-(<code>&lt;column_name&gt;_eq</code>), so they are equal.</p></dd>
+(<code>&lt;column_name&gt;_eq</code>), so they are equal.
+Its bounds are the intersection of their bounds (an error when it
+is empty), and its starting value is that of the first of them.</p></dd>
 
 </dl></div>
     <div class="section level2">
@@ -151,7 +153,8 @@ If <code>TRUE</code>, the free diagonal elements share one label
 <code><a href="MxHelperSigmaFromLDLLogAlgebra.html">MxHelperSigmaFromLDLLogAlgebra()</a></code>,
 <code><a href="MxHelperSigmaFromLDLMxMatrix.html">MxHelperSigmaFromLDLMxMatrix()</a></code>,
 <code><a href="MxHelperSigmaFromLDLSoftplusAlgebra.html">MxHelperSigmaFromLDLSoftplusAlgebra()</a></code>,
-<code><a href="MxHelperSoftplus.html">MxHelperSoftplus()</a></code></p></div>
+<code><a href="MxHelperSoftplus.html">MxHelperSoftplus()</a></code>,
+<code><a href="MxHelperVarBound.html">MxHelperVarBound()</a></code></p></div>
     </div>
     <div class="section level2">
     <h2 id="author">Author<a class="anchor" aria-label="anchor" href="#author"></a></h2>

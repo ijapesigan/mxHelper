@@ -4,6 +4,8 @@ positive definite Hessian (MxHelperHasPdHessian()) and no estimate at
 an actionable bound (MxHelperAtBounds()), for at most max_attempts
 attempts.
 A model without output starts with a wide and a local search.
+So does a model changed after it was fitted (for example, new starting
+values or bounds): its old output is dropped.
 Each attempt runs the model, nudges estimates off actionable
 bounds (MxHelperNudgeOffBounds()), relaxes bounds that are hit
 repeatedly or on the last attempt (MxHelperRelaxBoundsAtBounds()),
@@ -20,6 +22,8 @@ positive definite Hessian (MxHelperHasPdHessian()) and no estimate at
 an actionable bound (MxHelperAtBounds()), for at most max_attempts
 attempts.
 A model without output starts with a wide and a local search.
+So does a model changed after it was fitted (for example, new starting
+values or bounds): its old output is dropped.
 Each attempt runs the model, nudges estimates off actionable
 bounds (MxHelperNudgeOffBounds()), relaxes bounds that are hit
 repeatedly or on the last attempt (MxHelperRelaxBoundsAtBounds()),
@@ -39,7 +43,7 @@ without checks, is the one other projects copy."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">mxHelper</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.6</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.7</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -73,6 +77,8 @@ positive definite Hessian (<code><a href="MxHelperHasPdHessian.html">MxHelperHas
 an actionable bound (<code><a href="MxHelperAtBounds.html">MxHelperAtBounds()</a></code>), for at most <code>max_attempts</code>
 attempts.
 A model without output starts with a wide and a local search.
+So does a model changed after it was fitted (for example, new starting
+values or bounds): its old output is dropped.
 Each attempt runs the model, nudges estimates off actionable
 bounds (<code><a href="MxHelperNudgeOffBounds.html">MxHelperNudgeOffBounds()</a></code>), relaxes bounds that are hit
 repeatedly or on the last attempt (<code><a href="MxHelperRelaxBoundsAtBounds.html">MxHelperRelaxBoundsAtBounds()</a></code>),

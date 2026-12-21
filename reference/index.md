@@ -86,6 +86,8 @@
   : OpenMx Algebra of a Covariance Matrix from LDL Parts
 - [`MxHelperSoftplus()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperSoftplus.md)
   : Softplus
+- [`MxHelperVarBound()`](https://ijapesigan.github.io/mxHelper/reference/MxHelperVarBound.md)
+  : Bounds of Variances on the Softplus Scale
 
 ## Starting Values
 
