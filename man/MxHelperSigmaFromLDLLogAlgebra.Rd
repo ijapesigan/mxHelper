@@ -56,7 +56,8 @@ Other Covariance Matrix Functions:
 \code{\link[=MxHelperSigmaFromLDLFixed]{MxHelperSigmaFromLDLFixed()}},
 \code{\link[=MxHelperSigmaFromLDLMxMatrix]{MxHelperSigmaFromLDLMxMatrix()}},
 \code{\link[=MxHelperSigmaFromLDLSoftplusAlgebra]{MxHelperSigmaFromLDLSoftplusAlgebra()}},
-\code{\link[=MxHelperSoftplus]{MxHelperSoftplus()}}
+\code{\link[=MxHelperSoftplus]{MxHelperSoftplus()}},
+\code{\link[=MxHelperVarBound]{MxHelperVarBound()}}
 }
 \author{
 Ivan Jacob Agaloos Pesigan

@@ -5,6 +5,8 @@
 #' an actionable bound ([MxHelperAtBounds()]), for at most `max_attempts`
 #' attempts.
 #' A model without output starts with a wide and a local search.
+#' So does a model changed after it was fitted (for example, new starting
+#' values or bounds): its old output is dropped.
 #' Each attempt runs the model, nudges estimates off actionable
 #' bounds ([MxHelperNudgeOffBounds()]), relaxes bounds that are hit
 #' repeatedly or on the last attempt ([MxHelperRelaxBoundsAtBounds()]),

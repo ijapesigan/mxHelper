@@ -91,6 +91,39 @@ lapply(
         )
       }
     )
+    testthat::test_that(
+      desc = paste(text, "a run that fails returns NULL, not old output"),
+      code = {
+        # mxTryHard() stops
+        testthat::expect_null(
+          object = .MxHelperRun(
+            model = .TestChanged(),
+            silent = TRUE,
+            not_an_argument = 1
+          )
+        )
+        # every try fails: mxTryHard() returns a "try-error"
+        utils::capture.output(
+          fit <- suppressWarnings(
+            expr = .MxHelperRun(
+              model = .TestBroken(model = .TestChanged()),
+              silent = TRUE,
+              extraTries = 1
+            )
+          ),
+          type = "message"
+        )
+        testthat::expect_null(object = fit)
+        testthat::expect_warning(
+          object = MxHelperRun(
+            model = .TestChanged(),
+            silent = TRUE,
+            not_an_argument = 1
+          ),
+          regexp = "The fit failed"
+        )
+      }
+    )
   },
   text = "test-mxHelper-mx-helper-run"
 )

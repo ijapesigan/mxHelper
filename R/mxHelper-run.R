@@ -6,7 +6,8 @@
 #' ([MxHelperHasPdHessian()]).
 #' A model changed after it was fitted (for example, new starting
 #' values or bounds) is always fitted again.
-#' On an error, the input model is returned.
+#' When the run fails, `NULL` is returned with a warning, never the input
+#' model: its output would not be about its values.
 #' The arguments are checked first; the internal version,
 #' without checks, is the one other projects copy.
 #'
@@ -42,9 +43,7 @@
 #'   for example, when an estimate is at a bound.
 #' @param ... Further arguments to `OpenMx::mxTryHard()`.
 #'
-#' @return Returns an OpenMx model.
-#'   The internal version returns `NULL` when `model` is not an
-#'   OpenMx model.
+#' @return Returns the fitted OpenMx model, or `NULL` when the run failed.
 #'
 #' @examples
 #' set.seed(seed = 42)
@@ -122,7 +121,7 @@ MxHelperRun <- function(model,
     x = force,
     arg = "force"
   )
-  .MxHelperRun(
+  out <- .MxHelperRun(
     model = model,
     grad_tol = grad_tol,
     nd_tol = nd_tol,
@@ -136,4 +135,11 @@ MxHelperRun <- function(model,
     force = force,
     ...
   )
+  if (is.null(x = out)) {
+    warning(
+      "The fit failed: check the starting values and the model.",
+      call. = FALSE
+    )
+  }
+  out
 }

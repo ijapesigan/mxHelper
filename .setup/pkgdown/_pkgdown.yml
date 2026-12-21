@@ -51,6 +51,7 @@ reference:
   - MxHelperSigmaFromLDLMxMatrix
   - MxHelperSigmaFromLDLSoftplusAlgebra
   - MxHelperSoftplus
+  - MxHelperVarBound
 - title: Starting Values
   contents:
   - MxHelperCTVARBetaValues
